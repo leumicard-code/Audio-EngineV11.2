@@ -1,5 +1,5 @@
 # 🎧 Audio Engine V10.2 — GTK4 Player
-### Built from scratch. 32-bit float engine. Modern GTK4 interface. No Adwaita.
+### Built from scratch. 32-bit float engine. Modern GTK4 interface. with Adwaita.
 <img width="666" height="931" alt="889" src="https://github.com/user-attachments/assets/63bcfab3-29bc-4d88-8fe3-1214c95e3f29" />
 <img width="666" height="931" alt="AA44" src="https://github.com/user-attachments/assets/ddf43307-bb31-470a-9f3d-a5e0bc91d242" />
 -----------------------------------------------------------------------------------------------------------------------------------------------------
